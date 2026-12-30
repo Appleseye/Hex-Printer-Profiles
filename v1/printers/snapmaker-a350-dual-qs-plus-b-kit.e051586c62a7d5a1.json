@@ -1,0 +1,1 @@
+{"schema":1,"id":"snapmaker-a350-dual-qs-plus-b-kit","name":"Snapmaker A350 Dual QS+B Kit","x":320,"y":350,"z":264,"area":[320,256],"bed":[[0,0],[320,0],[320,350],[0,350]],"limits":[],"excluded":[[0,303,320,350]],"version":"e051586c62a7d5a1"}

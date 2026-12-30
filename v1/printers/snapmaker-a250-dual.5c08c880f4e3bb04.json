@@ -1,0 +1,1 @@
+{"schema":1,"id":"snapmaker-a250-dual","name":"Snapmaker A250 Dual","x":230,"y":250,"z":190,"area":[230,230],"bed":[[0,0],[230,0],[230,250],[0,250]],"limits":[],"excluded":[[0,240,230,250]],"version":"5c08c880f4e3bb04"}

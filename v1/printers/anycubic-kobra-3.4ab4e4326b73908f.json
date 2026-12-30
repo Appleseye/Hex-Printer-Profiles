@@ -1,0 +1,1 @@
+{"schema":1,"id":"anycubic-kobra-3","name":"Anycubic Kobra 3","x":255,"y":255,"z":260,"area":[251,251],"bed":[[0,0],[255,0],[255,255],[0,255]],"limits":[[[2,2],[2,253],[253,253],[253,2]]],"excluded":[],"version":"4ab4e4326b73908f"}

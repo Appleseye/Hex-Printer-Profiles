@@ -1,0 +1,1 @@
+{"schema":1,"id":"vzbot-330-awd","name":"Vzbot 330 AWD","x":330,"y":330,"z":400,"area":[330,330],"bed":[[0,0],[330,0],[330,330],[0,330]],"limits":[],"excluded":[],"version":"c18fc2d7b6764f85"}

@@ -1,0 +1,1 @@
+{"schema":1,"id":"prusa-mk3-5","name":"Prusa MK3.5","x":250,"y":210,"z":210,"area":[250,210],"bed":[[0,0],[250,0],[250,210],[0,210]],"limits":[],"excluded":[],"version":"363660f3e9abd8a6"}

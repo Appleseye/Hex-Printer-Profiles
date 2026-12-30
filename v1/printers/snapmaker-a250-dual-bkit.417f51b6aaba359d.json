@@ -1,0 +1,1 @@
+{"schema":1,"id":"snapmaker-a250-dual-bkit","name":"Snapmaker A250 Dual BKit","x":230,"y":250,"z":184,"area":[230,206],"bed":[[0,0],[230,0],[230,250],[0,250]],"limits":[],"excluded":[[0,228,230,250]],"version":"417f51b6aaba359d"}

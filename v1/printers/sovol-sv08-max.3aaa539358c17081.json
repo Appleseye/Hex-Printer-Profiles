@@ -1,0 +1,1 @@
+{"schema":1,"id":"sovol-sv08-max","name":"Sovol SV08 MAX","x":500,"y":500,"z":500,"area":[500,500],"bed":[[0,0],[500,0],[500,500],[0,500]],"limits":[],"excluded":[],"version":"3aaa539358c17081"}

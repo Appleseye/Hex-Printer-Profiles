@@ -1,0 +1,1 @@
+{"schema":1,"id":"qidi-x-plus-5","name":"Qidi X-Plus 5","x":320,"y":320,"z":300,"area":[302,320],"bed":[[0,0],[320,0],[320,320],[0,320]],"limits":[],"excluded":[[0,0,9,13]],"version":"371dc4ee09a69dc5"}

@@ -1,0 +1,1 @@
+{"schema":1,"id":"infimech-ex-plus-aps","name":"InfiMech EX+APS","x":250,"y":250,"z":167,"area":[234,250],"bed":[[0,0],[250,0],[250,250],[0,250]],"limits":[],"excluded":[[242,0,250,30]],"version":"90fc3c709a728b03"}

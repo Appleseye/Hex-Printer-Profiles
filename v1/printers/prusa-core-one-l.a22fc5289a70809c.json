@@ -1,0 +1,1 @@
+{"schema":1,"id":"prusa-core-one-l","name":"Prusa CORE One L","x":300,"y":300,"z":331,"area":[300,300],"bed":[[0,0],[300,0],[300,300],[0,300]],"limits":[],"excluded":[],"version":"a22fc5289a70809c"}

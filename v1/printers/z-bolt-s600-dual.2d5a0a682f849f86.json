@@ -1,0 +1,1 @@
+{"schema":1,"id":"z-bolt-s600-dual","name":"Z-Bolt S600 Dual","x":600,"y":600,"z":900,"area":[600,600],"bed":[[0,0],[600,0],[600,600],[0,600]],"limits":[],"excluded":[],"version":"2d5a0a682f849f86"}

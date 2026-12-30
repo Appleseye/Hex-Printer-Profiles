@@ -1,0 +1,1 @@
+{"schema":1,"id":"elegoo-centauri-2","name":"Elegoo Centauri 2","x":256,"y":256,"z":256,"area":[236,256],"bed":[[0,0],[256,0],[256,256],[0,256]],"limits":[],"excluded":[[246,0,256,20]],"version":"2b6fa0c005c8fd61"}

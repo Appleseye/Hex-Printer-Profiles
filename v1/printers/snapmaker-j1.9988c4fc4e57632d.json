@@ -1,0 +1,1 @@
+{"schema":1,"id":"snapmaker-j1","name":"Snapmaker J1","x":324,"y":200,"z":200,"area":[300,200],"bed":[[0,0],[324,0],[324,200],[0,200]],"limits":[],"excluded":[[312,0,324,200]],"version":"9988c4fc4e57632d"}

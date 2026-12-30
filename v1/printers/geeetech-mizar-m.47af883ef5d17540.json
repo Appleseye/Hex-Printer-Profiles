@@ -1,0 +1,1 @@
+{"schema":1,"id":"geeetech-mizar-m","name":"Geeetech Mizar M","x":255,"y":255,"z":260,"area":[255,255],"bed":[[0,0],[255,0],[255,255],[0,255]],"limits":[],"excluded":[],"version":"47af883ef5d17540"}

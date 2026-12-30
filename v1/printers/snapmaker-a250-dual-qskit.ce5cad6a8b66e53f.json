@@ -1,0 +1,1 @@
+{"schema":1,"id":"snapmaker-a250-dual-qskit","name":"Snapmaker A250 Dual QSKit","x":230,"y":250,"z":175,"area":[230,200],"bed":[[0,0],[230,0],[230,250],[0,250]],"limits":[],"excluded":[[0,225,230,250]],"version":"ce5cad6a8b66e53f"}

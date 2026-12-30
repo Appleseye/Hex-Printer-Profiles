@@ -1,0 +1,1 @@
+{"schema":1,"id":"xplorer-dual-gantry","name":"Xplorer Dual Gantry","x":400,"y":342.5,"z":401,"area":[400,342.5],"bed":[[10,0],[410,0],[410,342.5],[10,342.5]],"limits":[],"excluded":[],"version":"a6e4939faba12df9"}

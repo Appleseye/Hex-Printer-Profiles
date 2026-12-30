@@ -1,0 +1,1 @@
+{"schema":1,"id":"z-bolt-s600","name":"Z-Bolt S600","x":600,"y":600,"z":900,"area":[600,600],"bed":[[0,0],[600,0],[600,600],[0,600]],"limits":[],"excluded":[],"version":"6ee5c5a0322105ae"}

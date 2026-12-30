@@ -1,0 +1,1 @@
+{"schema":1,"id":"voron-switchwire-250","name":"Voron Switchwire 250","x":250,"y":210,"z":240,"area":[250,210],"bed":[[0,0],[250,0],[250,210],[0,210]],"limits":[],"excluded":[],"version":"77dd0bb741cb7913"}

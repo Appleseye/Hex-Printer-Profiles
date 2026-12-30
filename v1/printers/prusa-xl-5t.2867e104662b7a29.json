@@ -1,0 +1,1 @@
+{"schema":1,"id":"prusa-xl-5t","name":"Prusa XL 5T","x":360,"y":360,"z":360,"area":[360,360],"bed":[[0,0],[360,0],[360,360],[0,360]],"limits":[],"excluded":[],"version":"2867e104662b7a29"}

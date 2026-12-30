@@ -1,0 +1,1 @@
+{"schema":1,"id":"creality-k1","name":"Creality K1","x":220,"y":220,"z":250,"area":[220,210],"bed":[[0,0],[220,0],[220,220],[0,220]],"limits":[],"excluded":[[0,215,220,220]],"version":"8c13ad00f0eeed4a"}

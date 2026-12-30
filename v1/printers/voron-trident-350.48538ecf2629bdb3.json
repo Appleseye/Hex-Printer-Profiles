@@ -1,0 +1,1 @@
+{"schema":1,"id":"voron-trident-350","name":"Voron Trident 350","x":350,"y":350,"z":250,"area":[350,350],"bed":[[0,0],[350,0],[350,350],[0,350]],"limits":[],"excluded":[],"version":"48538ecf2629bdb3"}

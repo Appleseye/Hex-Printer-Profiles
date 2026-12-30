@@ -1,0 +1,1 @@
+{"schema":1,"id":"snapmaker-a250-dual-qs-plus-b-kit","name":"Snapmaker A250 Dual QS+B Kit","x":230,"y":250,"z":169,"area":[230,176],"bed":[[0,0],[230,0],[230,250],[0,250]],"limits":[],"excluded":[[0,213,230,250]],"version":"ba0ea7b189ca2297"}

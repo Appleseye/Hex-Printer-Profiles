@@ -1,0 +1,1 @@
+{"schema":1,"id":"qidi-x-smart-5","name":"Qidi X-Smart 5","x":180,"y":180,"z":180,"area":[156,180],"bed":[[0,0],[180,0],[180,180],[0,180]],"limits":[],"excluded":[[168,0,180,32]],"version":"ebd5dd09f4cbffff"}

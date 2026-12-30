@@ -1,0 +1,1 @@
+{"schema":1,"id":"elegoo-centauri-carbon","name":"Elegoo Centauri Carbon","x":256,"y":256,"z":256,"area":[236,256],"bed":[[0,0],[256,0],[256,256],[0,256]],"limits":[],"excluded":[[246,0,256,20]],"version":"0b2fa86ea1063d7d"}

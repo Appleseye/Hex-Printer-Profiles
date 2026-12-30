@@ -1,0 +1,1 @@
+{"schema":1,"id":"prusa-mk4-mmu3","name":"Prusa MK4 MMU3","x":250,"y":210,"z":220,"area":[250,210],"bed":[[0,0],[250,0],[250,210],[0,210]],"limits":[],"excluded":[],"version":"04cc0a7a88e2ea08"}

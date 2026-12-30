@@ -1,0 +1,1 @@
+{"schema":1,"id":"sovol-sv07-plus","name":"Sovol SV07 Plus","x":300,"y":300,"z":350,"area":[300,300],"bed":[[0,0],[300,0],[300,300],[0,300]],"limits":[],"excluded":[],"version":"4c493d60f956f63a"}

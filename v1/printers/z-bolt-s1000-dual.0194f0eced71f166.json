@@ -1,0 +1,1 @@
+{"schema":1,"id":"z-bolt-s1000-dual","name":"Z-Bolt S1000 Dual","x":1000,"y":1000,"z":1000,"area":[1000,1000],"bed":[[0,0],[1000,0],[1000,1000],[0,1000]],"limits":[],"excluded":[],"version":"0194f0eced71f166"}

@@ -1,0 +1,1 @@
+{"schema":1,"id":"qidi-q2c","name":"Qidi Q2C","x":270,"y":270,"z":256,"area":[248,270],"bed":[[0,0],[270,0],[270,270],[0,270]],"limits":[],"excluded":[[0,0,11,16]],"version":"60c64bf37116eebe"}

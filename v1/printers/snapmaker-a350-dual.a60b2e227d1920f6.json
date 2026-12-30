@@ -1,0 +1,1 @@
+{"schema":1,"id":"snapmaker-a350-dual","name":"Snapmaker A350 Dual","x":320,"y":350,"z":285,"area":[320,310],"bed":[[0,0],[320,0],[320,350],[0,350]],"limits":[],"excluded":[[0,330,320,350]],"version":"a60b2e227d1920f6"}

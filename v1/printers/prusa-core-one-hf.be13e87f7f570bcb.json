@@ -1,0 +1,1 @@
+{"schema":1,"id":"prusa-core-one-hf","name":"Prusa CORE One HF","x":250,"y":220,"z":270,"area":[250,220],"bed":[[0,0],[250,0],[250,220],[0,220]],"limits":[],"excluded":[],"version":"be13e87f7f570bcb"}

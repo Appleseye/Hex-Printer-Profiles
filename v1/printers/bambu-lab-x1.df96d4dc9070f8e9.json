@@ -1,0 +1,1 @@
+{"schema":1,"id":"bambu-lab-x1","name":"Bambu Lab X1","x":256,"y":256,"z":250,"area":[220,256],"bed":[[0,0],[256,0],[256,256],[0,256]],"limits":[],"excluded":[[0,0,18,28]],"version":"df96d4dc9070f8e9"}

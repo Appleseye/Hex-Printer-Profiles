@@ -1,0 +1,1 @@
+{"schema":1,"id":"raise3d-pro3-300-x-300","name":"Raise3D Pro3 (300 x 300)","x":300,"y":300,"z":300,"area":[300,300],"bed":[[0,0],[300,0],[300,300],[0,300]],"limits":[],"excluded":[],"version":"095c0a179bd1cdfe"}

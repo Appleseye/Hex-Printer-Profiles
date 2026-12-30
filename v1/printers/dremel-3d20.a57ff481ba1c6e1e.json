@@ -1,0 +1,1 @@
+{"schema":1,"id":"dremel-3d20","name":"Dremel 3D20","x":230,"y":150,"z":140,"area":[230,150],"bed":[[0,0],[230,0],[230,150],[0,150]],"limits":[],"excluded":[],"version":"a57ff481ba1c6e1e"}

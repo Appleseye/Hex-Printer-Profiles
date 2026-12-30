@@ -1,0 +1,1 @@
+{"schema":1,"id":"flashforge-ad5x","name":"Flashforge AD5X","x":220,"y":220,"z":220,"area":[220,220],"bed":[[0,0],[220,0],[220,220],[0,220]],"limits":[],"excluded":[],"version":"34cf56dc631d7b61"}

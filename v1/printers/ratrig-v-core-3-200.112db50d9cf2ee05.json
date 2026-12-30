@@ -1,0 +1,1 @@
+{"schema":1,"id":"ratrig-v-core-3-200","name":"RatRig V-Core 3 200","x":200,"y":200,"z":200,"area":[200,200],"bed":[[0,0],[200,0],[200,200],[0,200]],"limits":[],"excluded":[],"version":"112db50d9cf2ee05"}

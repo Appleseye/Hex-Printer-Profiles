@@ -1,0 +1,1 @@
+{"schema":1,"id":"snapmaker-a350-qskit","name":"Snapmaker A350 QSKit","x":320,"y":350,"z":310,"area":[320,320],"bed":[[0,0],[320,0],[320,350],[0,350]],"limits":[],"excluded":[[0,335,320,350]],"version":"51405a1595546e61"}

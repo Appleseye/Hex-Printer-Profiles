@@ -1,0 +1,1 @@
+{"schema":1,"id":"colido-160-v2","name":"CoLiDo 160 V2","x":160,"y":160,"z":180,"area":[160,160],"bed":[[0,0],[160,0],[160,160],[0,160]],"limits":[],"excluded":[],"version":"f3ee90136482c2b2"}

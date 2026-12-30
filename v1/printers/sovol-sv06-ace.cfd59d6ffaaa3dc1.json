@@ -1,0 +1,1 @@
+{"schema":1,"id":"sovol-sv06-ace","name":"Sovol SV06 ACE","x":220,"y":220,"z":250,"area":[220,220],"bed":[[0,0],[220,0],[220,220],[0,220]],"limits":[],"excluded":[],"version":"cfd59d6ffaaa3dc1"}

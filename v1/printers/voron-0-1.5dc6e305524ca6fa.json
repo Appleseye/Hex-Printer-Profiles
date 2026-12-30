@@ -1,0 +1,1 @@
+{"schema":1,"id":"voron-0-1","name":"Voron 0.1","x":120,"y":120,"z":120,"area":[120,120],"bed":[[0,0],[120,0],[120,120],[0,120]],"limits":[],"excluded":[],"version":"5dc6e305524ca6fa"}
